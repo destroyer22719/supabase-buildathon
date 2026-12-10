@@ -7,7 +7,8 @@ export default defineConfig({
     "*": "vp check --fix",
   },
   fmt: {
-    ignorePatterns: ["**/routeTree.gen.ts"],
+    // Generated files.
+    ignorePatterns: ["**/routeTree.gen.ts", "**/drizzle/meta/**"],
   },
   lint: {
     extends: [cloudflare],
