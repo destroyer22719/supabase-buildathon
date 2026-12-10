@@ -1,0 +1,11 @@
+{
+  "mcp": {
+    "servers": {
+      "drizzle": {
+        "type": "local",
+        "command": ["pnpm", "exec", "drizzle-kit", "mcp"],
+        "cwd": "/Users/nathancai/Downloads/Code_Projects/supabase-submission/apps/website"
+      }
+    }
+  }
+}
