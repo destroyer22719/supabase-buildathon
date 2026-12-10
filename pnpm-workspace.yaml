@@ -6,12 +6,16 @@ packages:
 catalogMode: prefer
 
 catalog:
+  "@tanstack/oxlint-config": ^0.2.0
   "@types/node": ^26.6.5
-  typescript: ^7.0.2
+  tsrs: 7.1.0-rc.1
   vite: npm:@voidzero-dev/vite-plus-core@8.4.2000
   vite-plus: 1.10.0
 overrides:
   vite@*: "catalog:"
+  # tsrs (bundled with Vite+) replaces both TypeScript and tsgolint
+  typescript: "-"
+  oxlint-tsgolint: "-"
 allowBuilds:
   esbuild: true
   lightningcss: true

@@ -10,6 +10,8 @@
   },
   "devDependencies": {
     "@cloudflare/oxlint-config": "^0.2.0",
+    "@tanstack/oxlint-config": "catalog:",
+    "tsrs": "catalog:",
     "vite-plus": "catalog:"
   },
   "devEngines": {

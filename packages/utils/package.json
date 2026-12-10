@@ -32,7 +32,7 @@
   },
   "devDependencies": {
     "@types/node": "catalog:",
-    "typescript": "catalog:",
+    "tsrs": "catalog:",
     "vite-plus": "catalog:"
   }
 }
