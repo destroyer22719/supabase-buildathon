@@ -23,9 +23,8 @@ export default defineConfig({
   // Only manage the app's own schema; leave Supabase-managed schemas (auth, storage, ...) alone.
   schemaFilter: ["public"],
   entities: {
-    roles: {
-      // Skip Supabase's built-in roles (anon, authenticated, service_role, ...).
-      provider: "supabase",
-    },
+    // Don't manage roles at all. drizzle-kit 1.0.0-rc.6 ignores `provider: "supabase"` and
+    // plans DROP ROLE for every Supabase role (anon, authenticated, postgres, ...).
+    roles: false,
   },
 });
