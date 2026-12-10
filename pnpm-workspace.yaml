@@ -12,3 +12,6 @@ catalog:
   vite-plus: 1.10.0
 overrides:
   vite@*: "catalog:"
+allowBuilds:
+  esbuild: true
+  lightningcss: true

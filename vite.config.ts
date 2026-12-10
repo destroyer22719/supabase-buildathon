@@ -5,11 +5,18 @@ export default defineConfig({
   staged: {
     "*": "vp check --fix",
   },
-  fmt: {},
+  fmt: {
+    ignorePatterns: ["**/routeTree.gen.ts"],
+  },
   lint: {
     extends: [cloudflare],
     env: cloudflare.env,
-    ignorePatterns: cloudflare.ignorePatterns,
+    ignorePatterns: [
+      ...(cloudflare.ignorePatterns ?? []),
+      "**/.output/**",
+      "**/.tanstack/**",
+      "**/routeTree.gen.ts",
+    ],
     options: { typeCheck: true },
     jsPlugins: [{ name: "vite-plus", specifier: "vite-plus/oxlint-plugin" }],
     rules: {
