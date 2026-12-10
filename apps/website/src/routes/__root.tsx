@@ -13,7 +13,10 @@ export const Route = createRootRoute({
         content: "Toronto ER wait estimates plus live notes from people in the waiting room.",
       },
     ],
-    links: [{ rel: "stylesheet", href: appCss }],
+    links: [
+      { rel: "stylesheet", href: appCss },
+      { rel: "icon", type: "image/svg+xml", href: "/favicon.svg" },
+    ],
   }),
   shellComponent: RootDocument,
   notFoundComponent: () => (
